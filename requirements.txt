@@ -1,0 +1,10 @@
+fastmcp
+fastapi
+uvicorn
+websockets
+pydantic
+httpx
+pyyaml
+google-genai
+numpy
+python-dotenv
